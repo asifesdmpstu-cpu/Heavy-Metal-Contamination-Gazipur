@@ -24,5 +24,7 @@ This project focuses on monitoring and analyzing heavy metal contamination in su
 
 [📄 View Figures & Tables (PDF)](Figure_&_table.pdf)
 [📊 View Graphs & Charts (PDF)](Graph_Charts.pdf)
+<br>
 **Correlation Matrix:**
+<br>
 ![Correlation Matrix](Correlation%20Matrix.png)
