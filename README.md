@@ -20,6 +20,9 @@ This project focuses on monitoring and analyzing heavy metal contamination in su
 **Sector-Wise Environmental Burden:** Group-wise comparison revealed that surface water samples associated with **Garments and Pharmaceutical** sites contributed much more strongly to the cumulative heavy metal load than textile and natural river points.
 **Source Insights via Cluster Analysis:** Hierarchical Cluster Analysis (HCA) revealed distinct non-random groupings, such as a highly correlated Cd-Pb cluster and a strong Cr-Cu association. This confirms that the elemental distribution is driven by a complex mix of localized industrial discharges and geogenic mineral weathering.
 
-# Attached Files
-*   **Heatmaps & Graphs:** (Images showing spatial distribution)
-*   **Data Sheets:** (Sample data or analysis outputs)
+# Attached Files & Visuals
+
+[📄 View Figures & Tables (PDF)](Figure_&_table.pdf)
+[📊 View Graphs & Charts (PDF)](Graph_Charts.pdf)
+**Correlation Matrix:**
+![Correlation Matrix](Correlation%20Matrix.png)
